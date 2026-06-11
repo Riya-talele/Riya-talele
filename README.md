@@ -14,16 +14,11 @@ Currently focused on:
 
 Building today what I aspire to master tomorrow.
 
-
 ## About Me
-
-🔎 Bio
 
 I'm a Data Analyst who loves digging into datasets to uncover trends and build models that inform decisions. My core strengths include exploratory data analysis (EDA), statistical testing, data preprocessing, and end-to-end predictive modeling.
 
 📍 Location: Pune
-
-🏢 Current: AI Variant
 
 📫 Email: taleleriya@gmail.com
 
@@ -34,7 +29,6 @@ To bridge the gap between data and decision-making by combining Analytics, Busin
 ⚡ Fun Fact
 
 I believe every dataset has a story—my job is to uncover it.
-
 
 ## Skills & Technologies
 
